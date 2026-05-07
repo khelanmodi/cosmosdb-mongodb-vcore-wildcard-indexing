@@ -21,7 +21,7 @@ import ch.qos.logback.classic.LoggerContext;
 public class ReIndex {
 
 	/**
-     * Connection String for the Cosmos DB for MongoDB vCore cluster
+     * Connection String for the Azure DocumentDB (with MongoDB compatibility) cluster
      */
     private static String MongovCoreConnectionString;
     
